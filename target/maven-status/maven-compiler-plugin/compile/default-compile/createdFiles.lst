@@ -1,0 +1,11 @@
+lk\ijse\eca\userservice\entity\User.class
+lk\ijse\eca\userservice\service\UserServiceImpl.class
+lk\ijse\eca\userservice\UserServiceApplication.class
+lk\ijse\eca\userservice\entity\User$Role.class
+lk\ijse\eca\userservice\dto\UserDTO$Response.class
+lk\ijse\eca\userservice\dto\UserDTO$UpdateRequest.class
+lk\ijse\eca\userservice\repository\UserRepository.class
+lk\ijse\eca\userservice\service\UserService.class
+lk\ijse\eca\userservice\controller\UserController.class
+lk\ijse\eca\userservice\dto\UserDTO.class
+lk\ijse\eca\userservice\dto\UserDTO$Request.class
